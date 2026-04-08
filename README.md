@@ -72,3 +72,9 @@ export default defineConfig([
 ])
 ```
 # give-u-second-phone
+
+<div align="center">
+
+MIT License © [wssddd](https://github.com/wssddd/give-u-second-phone.git)
+
+</div>
