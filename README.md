@@ -75,6 +75,6 @@ export default defineConfig([
 
 <div align="center">
 
-MIT License © [wssddd](https://github.com/wssddd/give-u-second-phone.git)
+MIT License © [wssddd](https://github.com/wssddd/give-u-second-phone.git) by MiniMAX Agent
 
 </div>
